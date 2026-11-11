@@ -8,7 +8,7 @@ Low-level GeoMx data processing (QC, normalisation) is described [here](/geomx/l
 
 # Datasets
 
-1. geomx_nicolau2025_CTR_TH_SN_VTA.rds ([Zenodo record 23390779](https://zenodo.org/records/23390779); DOI [10.5281/zenodo.23390779](https://doi.org/10.5281/zenodo.23390779))
+1. geomx_nicolau2025_CTR_TH_SN_VTA.rds (DOI [10.5281/zenodo.23390779](https://doi.org/10.5281/zenodo.23390779))
     - Seurat object of GeoMx control dataset: 9,012 genes x 129 TH+ ROIs (SNV n=49, SND n=43, VTA n=37) from 10 control donors (7 F, 3 M). Layers `counts` (raw) and `data` (normalised).
     - Metadata: `ROI`, `scan name`, `segment`, `SampleID`, `PMD hs`, `Brainregion`, `DV200`, `Age`, `Sex`, `Diagnosis`, `Brainbank_ID_recode` (de-identified donor). GeoMx collection plate is encoded in `SampleID` (`DSP-<plate>-<row>-<well>`).
 
