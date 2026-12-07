@@ -26,3 +26,12 @@ Low-level GeoMx data processing (QC, normalisation) is described [here](/geomx/l
 | ggpmisc | 0.6.2 | https://cran.r-project.org/package=ggpmisc | — |
 | dplyr | 1.2.0 | https://dplyr.tidyverse.org | RRID:SCR_016708 |
 | tibble | 3.3.1 | https://tibble.tidyverse.org | — |
+
+# Computational environment
+
+- [renv.lock](renv.lock) — R 4.5.1, Bioconductor 3.22 and all package versions (166 packages, including dependencies) used to run the analysis. To recreate the environment: `install.packages("renv"); renv::restore(lockfile = "renv.lock")`. Note: limma 3.65.4 and edgeR 4.7.5 are Bioconductor development builds; `renv::restore()` may report them as from a different Bioconductor release.
+- [sessionInfo.txt](sessionInfo.txt) — `sessionInfo()` output from running `nicolau2025_geomx_analysis.R` (macOS Sonoma 14.8.7, aarch64).
+
+# License
+
+MIT — see [LICENSE](/LICENSE).
